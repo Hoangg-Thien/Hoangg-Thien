@@ -5,8 +5,6 @@ Software Engineer Intern · Backend (Java, Spring Boot)
 IT student at Sai Gon University building backend systems with Java and Spring Boot,
 with a focus on data consistency, concurrency, and automated testing.
 
-**Currently:** Student Research Contributor at Sai Gon University · co-author of a paper under review
-
 ## Projects
 
 | Project | What it is | Stack | Link |
@@ -23,6 +21,6 @@ with a focus on data consistency, concurrency, and automated testing.
 
 ## Contact
 
-- Portfolio: TODO
+- Portfolio: leviethoangthien.vercel.app
 - Email: [leviethoangthien2005@gmail.com](mailto:leviethoangthien2005@gmail.com)
 - LinkedIn: [hoagthien23](https://www.linkedin.com/in/hoagthien23)
