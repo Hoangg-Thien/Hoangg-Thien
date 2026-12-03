@@ -1,26 +1,22 @@
 # Hi, I'm Hoang Thien 👋
 
-Software Engineer Intern · Backend (Java, Spring Boot)
-
 IT student at Sai Gon University building backend systems with Java and Spring Boot,
 with a focus on data consistency, concurrency, and automated testing.
 
-## Projects
+## Tech Stack
 
-| Project | What it is | Stack | Link |
-| --- | --- | --- | --- |
-| Sneaker E-Commerce Platform | Full-stack sneaker store with secure checkout and VNPay payments | Java 21, Spring Boot 3, PostgreSQL, React, Docker | [Repo](https://github.com/Hoangg-Thien/ecommerce-platform) · [Live demo](https://ecommerce-web-z14y.onrender.com) |
-| Flash Sale Simulator | Compares 5 stock-deduction strategies under concurrent load (72 k6 trials) | Java 21, Spring Boot 3, PostgreSQL, Redis, k6 | [Repo](https://github.com/Hoangg-Thien/flash-sale-simulator-system) |
-| Furniture MRP System | MRP with versioned BOMs, shortage calculation and approvals (team of 4) | Java 21, Spring Boot 3, PostgreSQL, JUnit, Testcontainers | [Repo](https://github.com/Hoangg-Thien/mrp-system) |
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,react,githubactions" alt="Tech stack" />
+</p>
 
-## Skills
+## GitHub Streak
 
-- **Backend & Languages:** Java, Spring Boot, Spring Security, Spring Data JPA, REST API, JWT, RBAC · React, HTML, CSS
-- **Data & Caching:** PostgreSQL (Supabase), Flyway, Redis (Redisson), schema design, transactions and locking
-- **Testing, DevOps & Tools:** JUnit, Testcontainers, k6, Docker, GitHub Actions, Render, Git, Swagger, Postman, Linux · Claude, OpenAI Codex
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=Hoangg-Thien&hide_border=true&border_radius=10&background=242938&stroke=3B4252&ring=6DB33F&fire=6DB33F&currStreakNum=6DB33F&currStreakLabel=6DB33F&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+</p>
 
 ## Contact
 
-- Portfolio: leviethoangthien.vercel.app
+- Portfolio: [leviethoangthien](https://leviethoangthien.vercel.app/)
 - Email: [leviethoangthien2005@gmail.com](mailto:leviethoangthien2005@gmail.com)
 - LinkedIn: [hoagthien23](https://www.linkedin.com/in/hoagthien23)
